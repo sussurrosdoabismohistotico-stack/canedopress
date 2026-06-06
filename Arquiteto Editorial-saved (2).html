@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Canedo | Arquivos de Investigação Rural</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700;900&family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F8F8F8',
+                        ink: '#222222',
+                        sepia: {
+                            light: '#FDF5E6',
+                            dark: '#704214'
+                        }
+                    },
+                    fontFamily: {
+                        headline: ['Playfair Display', 'serif'],
+                        body: ['Lora', 'serif'],
+                        condensed: ['Roboto Condensed', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #e5e5e5; }
+        .newspaper-page {
+            background-color: #F8F8F8;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 3rem;
+            color: #222222;
+        }
+        .grid-layout { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.5rem; }
+        .span-6 { grid-column: span 6; }
+        .span-3 { grid-column: span 3; }
+        .span-2 { grid-column: span 2; }
+        .sepia-mode { background-color: #FDF5E6; color: #704214; }
+        .sepia-mode img { filter: sepia(0.8); }
+        .line-clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    </style>
+</head>
+<body class="font-body">
+
+    <!-- Header Navigation/Title -->
+    <header class="text-center py-8 border-b-4 border-ink mb-8 bg-paper">
+        <h1 class="font-headline text-6xl uppercase tracking-tighter">Mr. Canedo</h1>
+        <p class="font-condensed text-sm tracking-widest mt-2 uppercase">Crônicas Rurais e Mistérios do Litoral</p>
+    </header>
+
+    <main>
+        <!-- Page 01: Capa -->
+        <section class="newspaper-page">
+            <div class="border-b border-ink pb-4 mb-6 flex justify-between font-condensed uppercase text-sm">
+                <span>Página 01 | Capa</span>
+                <span>Edição 198X</span>
+            </div>
+            <div class="grid-layout">
+                <div class="span-6 text-center">
+                    <h2 class="font-headline text-5xl md:text-7xl mb-6 leading-tight">O Silêncio Sobre as Águas do Sul</h2>
+                    <img src='https://opal.google/board/blobs/5fafa458-1e26-4906-9475-a5ca5a50eac8' alt='Fenômeno Luminoso' class="w-full h-96 object-cover mb-4 grayscale" />
+                    <p class="text-lg italic mb-8">Investigações revelam luzes inexplicáveis que submergem no litoral do Paraná sem causar agitação nas águas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 02 & 03: Bento Grid Style -->
+        <section class="newspaper-page">
+            <div class="border-b border-ink pb-4 mb-6 flex justify-between font-condensed uppercase text-sm">
+                <span>Página 02-03 | Notícias e Análises</span>
+            </div>
+            <div class="grid-layout">
+                <article class="span-3">
+                    <h3 class="font-headline text-2xl border-b border-ink mb-2">Círculos de Desidratação</h3>
+                    <p class="text-sm">Relatos sobre o solo rural nas proximidades da costa indicam um fenômeno de desidratação térmica extrema sem qualquer sinal de combustão. O gado evita áreas específicas.</p>
+                </article>
+                <article class="span-3">
+                    <h3 class="font-headline text-2xl border-b border-ink mb-2">O Efeito Rádio Amador</h3>
+                    <p class="text-sm">Rajadas de 42 segundos de estática, captadas em receptores analógicos, contêm pulsos codificados de natureza biológica desconhecida.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Page 04: Depoimentos (Sepia Mode) -->
+        <section class="newspaper-page sepia-mode">
+            <div class="border-b border-sepia-dark pb-4 mb-6 flex justify-between font-condensed uppercase text-sm">
+                <span>Página 04 | Testemunhos</span>
+            </div>
+            <div class="grid-layout">
+                <div class="span-6">
+                    <blockquote class="italic text-2xl mb-6">"O objeto não tocou a água. Ele infiltrou-se nela, como se fosse um filme sobrepondo a realidade, ignorando a física da superfície."</blockquote>
+                    <img src='https://opal.google/board/blobs/2b3f9159-13be-4254-a5d9-7acbac6f5ae1' alt='Ilustração de Testemunha' class="w-full h-64 object-cover" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 05-08: Content Density -->
+        <section class="newspaper-page">
+            <div class="grid-layout">
+                <div class="span-6 border-t border-ink pt-6">
+                    <h3 class="font-headline text-3xl mb-4">Arquivos e Especulações</h3>
+                    <div class="grid-layout gap-4">
+                        <div class="span-2">
+                            <h4 class="font-bold text-sm uppercase">Arquivos de Outubro</h4>
+                            <p class="text-xs">Sensaçao persistente de frio documentada em registros do dia 14 de 198X.</p>
+                        </div>
+                        <div class="span-2">
+                            <h4 class="font-bold text-sm uppercase">Sistema Nervoso</h4>
+                            <p class="text-xs">Especula-se que a atividade afeta o sistema nervoso central de animais domésticos.</p>
+                        </div>
+                        <div class="span-2">
+                            <h4 class="font-bold text-sm uppercase">Dilema Ético</h4>
+                            <p class="text-xs">O observador deve intervir ou permitir que o mistério siga seu curso natural?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer/Expediente -->
+                <div class="span-6 mt-12 bg-black text-white p-6 font-condensed text-xs">
+                    <p class="mb-2 uppercase tracking-widest text-center">Expediente: Editor-Chefe A. Canedo | Equipe de Arquivamento</p>
+                    <p class="text-center opacity-70">
+                        AVISO: Este conteúdo é uma obra de ficção, mistério e entretenimento baseada em crônicas rurais dos anos 1980. 
+                        Qualquer semelhança com nomes ou eventos reais é mera coincidência.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
